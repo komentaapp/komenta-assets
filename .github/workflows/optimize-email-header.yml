@@ -46,3 +46,5 @@ jobs:
             git commit -m "assets: generate optimized email header"
             git push
           fi
+
+# Converts the original PNG into an email-friendly cached asset.
